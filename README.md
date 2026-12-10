@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="76" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="76" />
+
+</div>
+
 # publish-documents
 
 > **Protocolo editorial, não um sistema editorial.** Uma skill do [Claude Code](https://claude.com/claude-code)
@@ -85,3 +91,15 @@ incluídos. A conversão SVG→PDF para o LaTeX nunca grava fora da pasta da pub
 ## Licença
 
 MIT. Os estilos CSL (ABNT, ACS) são do projeto Citation Style Language, sob CC BY-SA 3.0.
+
+---
+
+<div align="center">
+
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="120" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="120" />
+
+<br />
+
+**MPhysChem Lab** · **CEMOL — Centro de Estabilidade Biomolecular do Cerrado (UEG)**
+
+</div>
